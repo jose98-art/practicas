@@ -1,1 +1,1 @@
-proyecto desplegado https://freelancerjosevs.netlify.app
+ver proyecto: https://freelancerjosevs.netlify.app
